@@ -2,3 +2,4 @@ model_year: 2009
 supported_commands_by_ecu:
   "714":
   - 714.77E.222206|fc=1:TIGUAN_PQ35_FUEL_LVL
+  - 714.77E.222294|din=03:TIGUAN_PQ35_DIST_EMPTY
