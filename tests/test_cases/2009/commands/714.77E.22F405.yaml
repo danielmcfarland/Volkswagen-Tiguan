@@ -1,0 +1,8 @@
+command_id: 714.77E.22F405
+test_cases:
+- expected_values:
+    TIGUAN_DASH_COOLANT_T: 30
+  response: 77E0462F40568
+- expected_values:
+    TIGUAN_DASH_COOLANT_T: 30.75
+  response: 77E0462F40569
