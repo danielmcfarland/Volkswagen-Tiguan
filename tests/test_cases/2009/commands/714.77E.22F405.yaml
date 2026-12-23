@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TIGUAN_DASH_COOLANT_T: 44.25
   response: 77E0462F4057A
+- expected_values:
+    TIGUAN_DASH_COOLANT_T: 78
+  response: 77E0462F405A7
