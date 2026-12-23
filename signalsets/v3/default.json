@@ -299,7 +299,7 @@
   ]},
 { "hdr": "714", "rax": "77E", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
-    {"id": "TIGUAN_DASH_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
+    {"id": "TIGUAN_DASH_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 144, "min": -47.25, "mul": 0.75, "add": -47.25, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
 { "hdr": "714", "rax": "77E", "cmd": {"22": "F40C"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
   "signals": [
