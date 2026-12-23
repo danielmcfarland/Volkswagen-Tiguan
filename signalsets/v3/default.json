@@ -297,6 +297,18 @@
   "signals": [
     {"id": "TIGUAN_IAT", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "celsius" }, "name": "Cabin temperature"}
   ]},
+{ "hdr": "714", "rax": "77E", "cmd": {"22": "F405"}, "freq": 5, "dbgfilter": { "to": 2008, "from": 2010 },
+  "signals": [
+    {"id": "TIGUAN_DASH_COOLANT_T", "path": "Engine", "fmt": { "len": 8, "max": 144, "min": -47.25, "mul": 0.75, "add": -47.25, "unit": "celsius" }, "name": "Coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
+  ]},
+{ "hdr": "714", "rax": "77E", "cmd": {"22": "F40C"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
+  "signals": [
+    {"id": "TIGUAN_DASH_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
+  ]},
+{ "hdr": "714", "rax": "77E", "cmd": {"22": "F40D"}, "freq": 1, "dbgfilter": { "to": 2008, "from": 2010 },
+  "signals": [
+    {"id": "TIGUAN_DASH_VSS", "path": "Movement", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
+  ]},
 { "hdr": "715", "rax": "77F", "fcm1": true, "cmd": {"22": "2353"}, "freq": 1, "dbgfilter": { "to": 2015, "years": [2017, 2021, 2022], "from": 2026 },
   "signals": [
     {"id": "TIGUAN_CRASH_FRONT", "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, front"}
